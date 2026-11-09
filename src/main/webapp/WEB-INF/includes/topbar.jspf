@@ -1,0 +1,76 @@
+
+<%
+    String pageTitle = (String) request.getAttribute("pageTitle");
+
+    if (pageTitle == null) {
+        pageTitle = "Dashboard";
+    }
+
+    String pageSubtitle =
+        (String) request.getAttribute("pageSubtitle");
+
+    if (pageSubtitle == null) {
+        pageSubtitle = "Student Management System";
+    }
+
+    String adminName =
+        (String) session.getAttribute("adminUsername");
+
+    if (adminName == null) {
+        adminName = "Administrator";
+    }
+
+    String safeAdminName = adminName.replace("&", "&amp;")
+        .replace("<", "&lt;")
+        .replace(">", "&gt;")
+        .replace("\"", "&quot;")
+        .replace("'", "&#39;");
+%>
+
+<header class="topbar">
+
+    <!-- Left Section -->
+    <div class="topbar-left">
+
+        <button type="button"
+                class="sidebar-toggle"
+                id="sidebarToggle">
+            ☰
+        </button>
+
+        <div>
+            <h1><%= pageTitle %></h1>
+            <p><%= pageSubtitle %></p>
+        </div>
+
+    </div>
+
+    <!-- Right Section -->
+    <div class="topbar-right">
+
+        <div class="admin-info">
+
+            <span class="admin-avatar">A</span>
+
+            <span>
+                <strong><%= safeAdminName %></strong>
+                <small>Administrator</small>
+            </span>
+
+        </div>
+
+        <!-- Logout Button -->
+        <form action="${pageContext.request.contextPath}/logout"
+              method="post"
+              class="logout-form">
+
+            <button type="submit" class="logout-button">
+                <span>↪</span>
+                Sign Out
+            </button>
+
+        </form>
+
+    </div>
+
+</header>

@@ -1,0 +1,60 @@
+
+<aside class="sidebar" id="sidebar">
+
+    <a href="${pageContext.request.contextPath}/dashboard.jsp"
+       class="sidebar-brand">
+
+        <span class="sidebar-logo">S</span>
+
+        <span>
+            <strong>SMS Portal</strong>
+            <small>Management System</small>
+        </span>
+
+    </a>
+
+    <div class="sidebar-section">
+        WORKSPACE
+    </div>
+
+    <nav class="sidebar-navigation">
+
+        <a href="${pageContext.request.contextPath}/dashboard.jsp"
+           class="sidebar-link">
+
+            <span class="sidebar-icon">▦</span>
+            Dashboard
+
+        </a>
+
+        <a href="${pageContext.request.contextPath}/students"
+           class="sidebar-link">
+
+            <span class="sidebar-icon">♧</span>
+            All Students
+
+        </a>
+
+        <a href="${pageContext.request.contextPath}/addStudent"
+           class="sidebar-link">
+
+            <span class="sidebar-icon">+</span>
+            Add Student
+
+        </a>
+
+    </nav>
+
+    <div class="sidebar-bottom">
+
+        <span class="sidebar-bottom-title">
+            STUDENT MANAGEMENT
+        </span>
+
+        <small>
+            Admin workspace
+        </small>
+
+    </div>
+
+</aside>
